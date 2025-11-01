@@ -1,0 +1,15 @@
+# --- Chrome/Selenium Data ---
+# This is a large, temporary folder containing sensitive session and cache data.
+# It should NEVER be committed to the repository.
+chrome-data/
+
+# --- Python Virtual Environment ---
+# If you are using a virtual environment (e.g., venv), ignore it too.
+venv/
+.venv/
+
+# --- Python Cache ---
+__pycache__/
+*.pyc
+
+.downloads/
